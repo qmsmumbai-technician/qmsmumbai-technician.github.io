@@ -1,5 +1,15 @@
 [
   {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.abodedigital.kaarigar",
+    "sha256_cert_fingerprints": [
+      "3D:0E:02:9A:1F:0A:1D:A0:85:2B:C0:BD:55:27:08:13:02:52:7E:BB:30:B7:05:E4:51:B7:BF:E7:BA:27:2B:F8"
+    ]
+  }
+},
+  {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
