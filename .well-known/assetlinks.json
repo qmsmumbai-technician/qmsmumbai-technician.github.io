@@ -32,5 +32,13 @@
     "package_name": "com.abodedigital.fittrack",
     "sha256_cert_fingerprints": ["49:AD:C4:63:0D:36:D1:DE:96:6F:5A:B4:78:07:C6:70:11:39:C2:7C:65:79:59:0F:2A:C3:C3:02:50:C2:09:0E"]
   }
-}
+},
+    {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abodedigital.letuscare",
+      "sha256_cert_fingerprints": ["24:2F:11:EE:3A:70:F7:B8:FC:D4:A1:96:57:7B:2F:31:87:0F:BF:2D:5B:13:D5:79:06:D9:00:82:88:A5:0B:BD"]
+    }
+  }
 ]
