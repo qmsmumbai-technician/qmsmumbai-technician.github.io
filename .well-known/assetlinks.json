@@ -1,14 +1,12 @@
 [
   {
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.abodedigital.kaarigar",
-    "sha256_cert_fingerprints": [
-      "3D:0E:02:9A:1F:0A:1D:A0:85:2B:C0:BD:55:27:08:13:02:52:7E:BB:30:B7:05:E4:51:B7:BF:E7:BA:27:2B:F8"
-    ]
-  }
-},
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abodedigital.kaarigar",
+      "sha256_cert_fingerprints": ["3D:0E:02:9A:1F:0A:1D:A0:85:2B:C0:BD:55:27:08:13:02:52:7E:BB:30:B7:05:E4:51:B7:BF:E7:BA:27:2B:F8"]
+    }
+  },
   {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
@@ -26,29 +24,31 @@
     }
   },
   {
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.abodedigital.fittrack",
-    "sha256_cert_fingerprints": ["49:AD:C4:63:0D:36:D1:DE:96:6F:5A:B4:78:07:C6:70:11:39:C2:7C:65:79:59:0F:2A:C3:C3:02:50:C2:09:0E"]
-  }
-},
-    {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abodedigital.fittrack",
+      "sha256_cert_fingerprints": ["49:AD:C4:63:0D:36:D1:DE:96:6F:5A:B4:78:07:C6:70:11:39:C2:7C:65:79:59:0F:2A:C3:C3:02:50:C2:09:0E"]
+    }
+  },
+  {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.abodedigital.letuscare",
-      "sha256_cert_fingerprints": ["24:2F:11:EE:3A:70:F7:B8:FC:D4:A1:96:57:7B:2F:31:87:0F:BF:2D:5B:13:D5:79:06:D9:00:82:88:A5:0B:BD",
-"AE:AE:AA:62:94:FF:5F:EF:D4:48:34:E5:9B:88:90:DC:49:1B:09:00:EC:6C:8F:59:71:A8:5E:BC:AC:5D:3D:D2"]
+      "sha256_cert_fingerprints": [
+        "24:2F:11:EE:3A:70:F7:B8:FC:D4:A1:96:57:7B:2F:31:87:0F:BF:2D:5B:13:D5:79:06:D9:00:82:88:A5:0B:BD",
+        "AE:AE:AA:62:94:FF:5F:EF:D4:48:34:E5:9B:88:90:DC:49:1B:09:00:EC:6C:8F:59:71:A8:5E:BC:AC:5D:3D:D2"
+      ]
     }
-  }
-  ,
+  },
   {
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
       "package_name": "com.abodedigitaltech.myyoga",
       "sha256_cert_fingerprints": [
+        "26:BE:A8:C7:28:DB:BB:A4:42:99:C6:20:52:A7:A1:BD:E7:0C:C3:21:00:79:E8:96:0A:84:C5:0A:B3:2A:85:E0",
         "25:B1:EC:FC:E7:E5:9A:8C:AA:33:13:92:59:E4:F2:54:53:D8:7E:26:66:E3:8F:D4:51:8F:D3:60:15:3E:92:52",
         "FC:06:CD:60:B7:4B:65:91:82:7A:23:72:E0:E4:0F:D4:9E:6C:ED:06:5A:93:17:12:6B:DF:E9:9B:04:18:A9:F5"
       ]
